@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Information Card - Aryan Singh</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Student Information Card</h1>
+    <p>Responsive card styled with CSS Box Model, Flexbox, Hover Effects &amp; Media Queries</p>
+  </header>
+
+  <main class="wrap">
+    <article class="card">
+      <div class="photo-box">
+        <img src="photo.jpeg" alt="Photograph of Aryan Singh">
+        <span class="status-badge">Pursuing</span>
+      </div>
+
+      <div class="details">
+        <span class="roll-tag">Roll No: RU-26-00213</span>
+        <h2>Aryan Singh</h2>
+        <p class="course">
+          <strong>B.Tech CSE (AI/ML)</strong><br>
+          Rungta International Skills University, Bhilai
+        </p>
+
+        <div class="tabs" role="tablist" aria-label="Student information tabs">
+          <button type="button" class="tab-btn active" data-info="course">Course</button>
+          <button type="button" class="tab-btn" data-info="education">Education</button>
+          <button type="button" class="tab-btn" data-info="skills">Skills</button>
+          <button type="button" class="tab-btn" data-info="goal">Goal</button>
+          <button type="button" id="theme" class="theme-btn">Dark mode</button>
+        </div>
+
+        <p id="info" aria-live="polite">
+          B.Tech in Computer Science and Engineering with specialization in AI/ML (Roll No: RU-26-00213).
+        </p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    Unit 3 Practical &bull; Rungta International Skills University, Bhilai
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

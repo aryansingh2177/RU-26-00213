@@ -1,0 +1,21 @@
+{
+  "name": "Aryan Singh",
+  "rollNo": "RU-26-00213",
+  "program": "B.Tech CSE (AI/ML)",
+  "university": "Rungta International Skills University, Bhilai",
+  "status": "Pursuing",
+  "school": {
+    "name": "Shyamlal Jain Uchh Vidyalaya",
+    "class12PassingYear": 2025,
+    "class10PassingYear": 2023
+  },
+  "email": "singharyan841234@gmail.com",
+  "skills": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "Responsive Design",
+    "Git & GitHub",
+    "AI/ML Basics"
+  ]
+}

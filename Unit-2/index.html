@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechFest 2027 - Online Event Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <span class="eyebrow">Rungta International Skills University, Bhilai</span>
+    <h1>TechFest 2027</h1>
+    <p>Annual inter-college coding, web design, AI/ML, and technical quiz festival. Register now to secure your spot!</p>
+  </header>
+
+  <main class="wrap">
+    <form class="box" action="#" method="get">
+      <h2>Online Event Registration</h2>
+      <p class="subtitle">Please fill in all required participant details carefully. Fields marked with * are mandatory.</p>
+
+      <div class="two">
+        <div class="field">
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" name="name" placeholder="e.g., Aryan Singh" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="e.g., name@example.com" required>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone Number (10 digits) *</label>
+          <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" placeholder="9876543210" title="Enter a valid 10-digit mobile number" required>
+        </div>
+
+        <div class="field">
+          <label for="dob">Date of Birth *</label>
+          <input type="date" id="dob" name="dob" required>
+        </div>
+      </div>
+
+      <div class="field gap">
+        <label for="category">Event Category *</label>
+        <select id="category" name="category" required>
+          <option value="">-- Choose an Event Category --</option>
+          <option value="coding">Competitive Coding</option>
+          <option value="web-design">Web Design Challenge</option>
+          <option value="ai-ml">AI / ML Hackathon</option>
+          <option value="quiz">Technical Quiz</option>
+        </select>
+      </div>
+
+      <fieldset class="gap radio-group">
+        <legend>Participation Mode *</legend>
+        <label class="inline"><input type="radio" name="mode" value="solo" checked required> Individual (Solo)</label>
+        <label class="inline"><input type="radio" name="mode" value="team" required> Team (Up to 3 members)</label>
+      </fieldset>
+
+      <label class="gap check" for="terms">
+        <input type="checkbox" id="terms" name="terms" required>
+        I confirm the details above are accurate and accept the event terms and conditions. *
+      </label>
+
+      <div class="actions">
+        <button type="submit">Submit Registration</button>
+        <button type="reset" class="alt">Reset Form</button>
+      </div>
+    </form>
+  </main>
+
+  <footer>
+    Unit 2 Practical &bull; Submitted by Aryan Singh (Roll No: RU-26-00213)
+  </footer>
+</body>
+</html>

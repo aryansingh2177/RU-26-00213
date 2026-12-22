@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Development Lab | Aryan Singh (RU-26-00213)</title>
+  <style>
+    :root {
+      --ink: #10223a;
+      --blue: #1d5fd1;
+      --teal: #0f8b8d;
+      --gold: #f4b740;
+      --bg: #eef2f8;
+      --card: #ffffff;
+      --muted: #52627a;
+      --line: #d9e0ec;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--bg);
+    }
+    .hero {
+      background: linear-gradient(125deg, var(--ink) 0%, var(--blue) 70%, var(--teal) 100%);
+      color: #fff;
+      padding: 48px 20px 92px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      font-size: 0.85rem;
+      letter-spacing: 0.03em;
+      margin-bottom: 12px;
+    }
+    .hero h1 { margin: 0; font-size: clamp(1.7rem, 3vw, 2.3rem); }
+    .hero p { margin: 8px 0 0; opacity: 0.9; font-size: 1rem; }
+    .wrap {
+      max-width: 960px;
+      margin: -56px auto 40px;
+      padding: 0 18px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--blue);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 12px 28px rgba(16, 34, 58, 0.09);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 34px rgba(16, 34, 58, 0.14);
+    }
+    .unit-tag {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--teal);
+    }
+    .card h2 { margin: 0; font-size: 1.15rem; }
+    .card p { margin: 0; font-size: 0.94rem; color: var(--muted); flex-grow: 1; }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      align-self: flex-start;
+      padding: 9px 16px;
+      border-radius: 8px;
+      background: var(--blue);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .btn:hover { filter: brightness(1.1); }
+    .card.featured { border-top-color: var(--gold); }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <span class="badge">RU-100-01-00002-V2 • Web Development Laboratory</span>
+    <h1>Aryan Singh — Practical Portfolio</h1>
+    <p>Roll No: <strong>RU-26-00213</strong> &nbsp;|&nbsp; B.Tech CSE (AI/ML) &nbsp;|&nbsp; Rungta International Skills University, Bhilai</p>
+  </header>
+
+  <main class="wrap">
+    <section class="grid" aria-label="List of Web Development Practicals">
+      <article class="card">
+        <span class="unit-tag">Unit 1 • HTML Fundamentals</span>
+        <h2>Personal Profile Webpage</h2>
+        <p>Semantic HTML5 structure with bio, ordered educational qualifications, text formatting, and HTML comments.</p>
+        <a class="btn" href="Unit-1/index.html">Open Practical 1 →</a>
+      </article>
+
+      <article class="card">
+        <span class="unit-tag">Unit 2 • HTML5 Forms</span>
+        <h2>Online Event Registration</h2>
+        <p>College TechFest registration form featuring proper labels, HTML5 input types, validation, dropdown, checkbox, and reset.</p>
+        <a class="btn" href="Unit-2/index.html">Open Practical 2 →</a>
+      </article>
+
+      <article class="card">
+        <span class="unit-tag">Unit 3 • CSS Styling</span>
+        <h2>Student Information Card</h2>
+        <p>Responsive student card demonstrating Box Model, Flexbox, hover effects, media queries, and interactive theme toggle.</p>
+        <a class="btn" href="Unit-3/index.html">Open Practical 3 →</a>
+      </article>
+
+      <article class="card">
+        <span class="unit-tag">Unit 4 • JavaScript</span>
+        <h2>Interactive Simple Calculator</h2>
+        <p>Separate arithmetic functions, division-by-zero protection, <code>addEventListener()</code>, DOM updates, and live history.</p>
+        <a class="btn" href="Unit-4/index.html">Open Practical 4 →</a>
+      </article>
+
+      <article class="card featured">
+        <span class="unit-tag">Unit 5 • Hosting &amp; Deployment</span>
+        <h2>Personal Portfolio Website</h2>
+        <p>Complete personal portfolio with About Me, Education, JSON-powered Skills, Projects, and Contact sections.</p>
+        <a class="btn" href="Unit-5/index.html">Open Practical 5 →</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    School of Computer Science and Engineering &bull; Rungta International Skills University, Bhilai
+  </footer>
+</body>
+</html>

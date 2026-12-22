@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Simple Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Interactive Simple Calculator</h1>
+    <p>Enter two numbers and choose an arithmetic operation</p>
+  </header>
+
+  <main class="wrap">
+    <section class="box calc" aria-label="Calculator">
+      <div class="display">
+        <span class="expression" id="expression">Ready to calculate</span>
+        <p id="result" aria-live="polite">0</p>
+      </div>
+
+      <div class="two">
+        <div class="field">
+          <label for="a">First Number</label>
+          <input type="number" id="a" step="any" placeholder="Enter first number">
+        </div>
+        <div class="field">
+          <label for="b">Second Number</label>
+          <input type="number" id="b" step="any" placeholder="Enter second number">
+        </div>
+      </div>
+
+      <div class="keys">
+        <button type="button" id="add">+ Add</button>
+        <button type="button" id="sub">&minus; Subtract</button>
+        <button type="button" id="mul">&times; Multiply</button>
+        <button type="button" id="div">&divide; Divide</button>
+      </div>
+
+      <button type="button" id="clear">Clear All</button>
+
+      <h2>Calculation History</h2>
+      <ul id="history">
+        <li class="empty">No calculations yet.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Unit 4 Practical &bull; Aryan Singh (Roll No: RU-26-00213)
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
